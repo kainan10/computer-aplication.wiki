@@ -60,10 +60,10 @@ ______________________________________________________________________________
 
 
 # Profits - Grant Arnett
-Our store is based on the everyday consumer. We are in the business of supply and demand so as the demand for our products increases the supply and profit will increase. 
+## Our store is based on the everyday consumer. We are in the business of supply and demand so as the demand for our products increases the supply and profit will increase. 
 
 # Business expectations - Grant Arnett
-Our expectations as a company are to keep expanding throughout the country. Also, our business is now online which is more consumer-friendly during these pandemic times. This has increased revenue for us and if the company keeps on this track we will be worldwide.
+## Our expectations as a company are to keep expanding throughout the country. Also, our business is now online which is more consumer-friendly during these pandemic times. This has increased revenue for us and if the company keeps on this track we will be worldwide.
 ______________________________________________________________________________
 
 # Marketing - Kainan Dos Santos
