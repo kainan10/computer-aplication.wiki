@@ -47,9 +47,9 @@ This aspect is our main goal to improve in the future, and we feel that it will 
 # Threats - Lucas Silva
 
 ## Low prices in some of our competitors’ stores with low-quality products. Selling a fake feeling of getting a good sportive product.
-Actually, this is the worst point to be discussed, because the fake feeling to sell a third line product cheaply and make the customer believe that it is the best option to buy is a kind of unethical behavior against some people that confidence is essential.
+## Actually, this is the worst point to be discussed, because the fake feeling to sell a third line product cheaply and make the customer believe that it is the best option to buy is a kind of unethical behavior against some people that confidence is essential.
 ## A complex delivery process by online sales.
-The other companies have a better delivery service than our available delivery service.
+## The other companies have a better delivery service than our available delivery service.
 
 ______________________________________________________________________________
 
