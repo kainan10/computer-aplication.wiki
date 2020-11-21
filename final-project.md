@@ -1,7 +1,7 @@
 # About our business - Joao Vitor Bonanoni
 
 ## BRA Sports Goods offers the best quality of sportive goods, working with the 10 most famous brands on the market. One of the unique companies that provide high-level professional sportive goods. The company was founded in 2002 and had its original store located in Kansas City. During the past years, we have been increasing our customers and profits.
-Based on survey researches our company is able to offer the best quality of service inside the sports area in Missouri state.
+## Based on survey researches our company is able to offer the best quality of service inside the sports area in Missouri state.
 # Situation analysis -Joao Vitor Bonanoni
 
 # Location
@@ -28,7 +28,7 @@ ______________________________________________________________________________
 ## Lack of availability in other states
 This aspect is our main goal to improve in the future, and we feel that it will leverage our selling rates.
 ## Restrict reach to find employees outside the state (MO).
-Our store prioritizes a mix of cultures, and we know that expanding our store to different states will be possible to bring new people with different ways to think and help us to grow our development as a store and family.
+## Our store prioritizes a mix of cultures, and we know that expanding our store to different states will be possible to bring new people with different ways to think and help us to grow our development as a store and family.
 ## Bureaucracy on the delivery process.
 ## The high bureaucracy is a bad problem that actually we are still facing to delivery the products, the high taxes, and the slow delivery method is being a negative point between the customers and the company.
 
@@ -36,11 +36,11 @@ Our store prioritizes a mix of cultures, and we know that expanding our store to
 # Opportunities - Lucas Silva
 
 ## Reach college athletes that live around our stores.
-It consists of offering an easy way for the athletes to find their sportive products with good prices and high quality, prioritizing the comfort of the person that will acquire the product. 
+## It consists of offering an easy way for the athletes to find their sportive products with good prices and high quality, prioritizing the comfort of the person that will acquire the product. 
 ##  Promote our company through colleges.
 ## This idea stands for in a fast spread of the company’s name, essentially it will support the store increasing the chances to be a master sponsor in each college.
 # Growing to neighbor states 
-It is the basic idea of a businessman, to expand the business to reach excellent levels, could be economical, social, and in relation to marketing. 
+## It is the basic idea of a businessman, to expand the business to reach excellent levels, could be economical, social, and in relation to marketing. 
 ## Promote events to support the practice of sports in schools. 
 ## This aspect stands for a boost of the practice of sports, trying to encourage the world be more sportive active
 
